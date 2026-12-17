@@ -86,8 +86,5 @@ PORT=5001
 REACT_APP_BASE_URL=your_backend_url
 ```
 
-## Author
 
-**Alok Raj**
-GitHub: https://github.com/Alokraj76
 
