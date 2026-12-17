@@ -12,53 +12,6 @@ Live = https://educonnect-f.onrender.com/
 * Database: MongoDB
 * API: REST API
 
-## Project Structure
-
-```text
-75ways/
-├── frontend/
-└── backend/
-```
-
-## Setup
-
-### 1. Clone Repository
-
-```bash
-git clone https://github.com/Alokraj76/75ways.git
-cd 75ways
-```
-
-### 2. Backend
-
-```bash
-cd backend
-npm install
-```
-
-Create `.env`:
-
-```env
-MONGO_URL=your_mongodb_connection_string
-PORT=5001
-```
-
-Run:
-
-```bash
-npm start
-```
-
-### 3. Frontend
-
-Open another terminal:
-
-```bash
-cd frontend
-npm install
-npm start
-```
-
 Frontend runs at:
 
 ```text
